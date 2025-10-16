@@ -1,12 +1,12 @@
 {
-  "name": "SAMPATHloc8r",
+  "name": "ADARSHloc8r",
   "version": "0.0.0",
   "private": true,
   "scripts": {
     "start": "node ./bin/www"
   },
   "dependencies": {
-    "SAMPATHloc8r": "file:",
+    "ADARSHloc8r": "file:",
     "bcryptjs": "^3.0.2",
     "cookie-parser": "~1.4.4",
     "debug": "~2.6.9",

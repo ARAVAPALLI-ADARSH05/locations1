@@ -2,7 +2,7 @@ const locations = [
   {
     _id: 'mjr square',
     name: 'mjr square',
-    address: '125 High Street, Reading, RG6 1PS',
+    address: ' Narapalli opposite  HP petrol Bunk',
     rating: 3,
     facilities: ['clothes', 'Food', 'Premium wifi'],
     distance: '100m',
@@ -16,7 +16,7 @@ const locations = [
   {
     _id: '90s cafe',
     name: '90s cafe',
-    address: '125 High Street, Reading, RG6 1PS',
+    address: 'Venkatapur X road',
     rating: 4,
     facilities: ['Hot drinks', 'fast food', 'Premium wifi'],
     distance: '200m',
@@ -28,9 +28,9 @@ const locations = [
     ]
   },
   {
-    _id: 'burger-king',
-    name: 'Burger king',
-    address: '125 High Street, Reading, RG6 1PS',
+    _id: 'MC-Donals',
+    name: 'MC-Donals',
+    address: 'Beside mjr mall,narpalli',
     rating: 2,
     facilities: ['Burger', 'Food', 'Premium wifi'],
     distance: '250m',
@@ -44,7 +44,7 @@ const locations = [
   {
     _id: 'tulips',
     name: 'Tulips',
-    address: '325 High Street, Reading, RG6 1PS',
+    address: 'chengichrla X road',
     rating: 2,
     facilities: ['Burger', 'Food', 'Premium wifi'],
     distance: '250m',
